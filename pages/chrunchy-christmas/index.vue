@@ -37,18 +37,18 @@
         <div class="relative">
             <div class="flex flex-col m-12">
                 <div class="flex justify-center my-12">
-                    <!--<div class="w-96 flex justify-end">
+                    <div class="w-96 flex justify-end">
                         <img src="/screenshots/2023-08-30_19.45.03.webp" class="my-auto border-8 border-[#e1c7b8] mx-8">
                     </div>
                     <div class="w-1/4">
                         <h1 class="font-header text-7xl">A Frosty Fresh Trailer</h1>
                         <p class="text-xl">
-                            Chrunchy Christmas is back for 2025! Take a step into our winter wonderland to see who gets to help
+                            Chrunchy Christmas is back one last time for 2026! Take a step into our winter wonderland to see who gets to help
                             Santa deliver presents on Christmas Eve. Complete a series of five challenges that test your
                             grit, kindness, determination, as well as your ability to make, travel with, and deliver presents
                             with your team.
                         </p>
-                    </div>-->
+                    </div>
                 </div>
                 <div class="text-center w-2/3 lg:w-1/4 mx-auto my-12">
                     <h1 class="font-header text-4xl md:text-7xl">The Joy of Giving</h1>

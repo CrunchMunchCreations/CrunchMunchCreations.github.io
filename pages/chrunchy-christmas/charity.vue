@@ -13,16 +13,16 @@
                     This year, it's uniting  games, creators and their communities to raise money for the following charities:
                     <br>
                     (TBD)
-                    <!--<ul class="list-disc list-inside">
+                    <ul class="list-disc list-inside">
                         <li><a href="https://www.thecalmzone.net/" target="_blank">Campaign Against Living Miserably (CALM)</a></li>
                         <li><a href="https://www.warchild.org.uk/" target="_blank">War Child</a></li>
-                        <li><a href="https://www.autistica.org.uk/" target="_blank">Autistica</a></li>
                         <li><a href="https://becomecharity.org.uk/" target="_blank">Become</a></li>
-                        <li><a href="https://www.grandappeal.org.uk/" target="_blank">The Grand Appeal</a></li>
+                        <li><a href="https://gosh.org/" target="_blank">Great Ormond Street Hospital Charity (GOSH)</a></li>
                         <li><a href="https://worldwish.org/" target="_blank">Make-A-Wish</a></li>
+                        <li><a href="https://www.specialeffect.org.uk/" target="_blank">SpecialEffect</a></li>
                         <li><a href="https://www.thetrevorproject.org/" target="_blank">The Trevor Project</a></li>
                         <li><a href="https://www.wwf.org.uk/" target="_blank">Worldwide Fund for Nature (WWF)</a></li>
-                    </ul>-->
+                    </ul>
                     <br>
                     By donating £35 or more to Jingle Jam, supporters will be given access to the Jingle Jam Games Collection.
                     The Games Collection is a unique reward curated by Jingle Jam, typically featuring 14-18 premium games in a mix of genres.
@@ -30,7 +30,7 @@
             </div>
 
             <div class="my-8">
-                <h2 class="font-header text-3xl uppercase">Our Goals (2025)</h2>
+                <h2 class="font-header text-3xl uppercase">Our Goals (2026)</h2>
                 <p>
                     In 2023, we were proud to surpass our £500 goal and raise £650 for Jingle Jam, far beyond our hopes for the first year of Chrunchy Christmas, which we were incredibly grateful for.<br><br>
                     In 2024, we successfully reached our stretch goal of £1,000, contributing to the overall Jinglecrafters campaign, which reached £3,245!<br><br>
@@ -42,7 +42,7 @@
             <div class="my-8">
                 <h2 class="font-header text-3xl uppercase">Donation Milestones</h2>
                 <p>
-                    <!--£100 - Cosmetics Unlock in Game
+                    £100 - Cosmetics Unlock in Game
                     £200 - Cosmetics Unlock in Game
                     £300 - Cosmetics Unlock in Game
                     £350 - <strong>Chaotic Mode Enabled - Don't Wake Peepaw!</strong>
@@ -53,8 +53,7 @@
                     £750 - <strong>Chaotic Mode Enabled - Mace Race</strong>
                     £800 - Cosmetics Unlock in Game
                     £900 - Cosmetics Unlock in Game
-                    £1,000 - Legendary Cosmetics Unlock in Game-->
-                    (TBD)
+                    £1,000 - Legendary Cosmetics Unlock in Game
                 </p>
             </div>
         </div>
