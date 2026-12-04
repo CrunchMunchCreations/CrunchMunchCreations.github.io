@@ -35,7 +35,7 @@
             <TeamInfo name="Team Green" id="green">
                 <TeamMember url="https://twitch.tv/raddles" name="raddles" avatar="raddles"  />
                 <TeamMember url="https://twitch.tv/ladyauro" name="LadyAuro" avatar="ladyauro"  />
-                <TeamMember url="https://twitch.tv/yippee_kai_day" name="YippeeKaiDay" avatar="yippeekaiday"  />
+                <TeamMember url="https://twitch.tv/yippeekaiday" name="YippeeKaiDay" avatar="yippeekaiday"  />
             </TeamInfo>
             <TeamInfo name="Team Cyan" id="cyan">
                 <TeamMember url="https://twitch.tv/lukecraig" name="LukeCraig" avatar="lukecraig"  />
