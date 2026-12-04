@@ -45,7 +45,7 @@
             <TeamInfo name="Team Aqua" id="aqua">
                 <TeamMember url="https://twitch.tv/jesslolliepop" name="jesslolliepop" avatar="jesslolliepop"  />
                 <TeamMember url="https://twitch.tv/katiegobrr" name="KatieGoBrr" avatar="katiegobrr"  />
-                <TeamMember url="https://twitch.tv/doovid" name="Doovid" avatar="doovid"  />
+                <TeamMember url="https://twitch.tv/doovid_" name="Doovid" avatar="doovid"  />
             </TeamInfo>
             <TeamInfo name="Team Blue" id="blue">
                 <TeamMember url="https://twitch.tv/kingelffe" name="KingElffe" avatar="kingelffe"  />
